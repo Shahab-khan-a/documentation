@@ -54,7 +54,7 @@ export async function backupRecordsToGoogleDrive(
     let primaryFileId: string | undefined;
     let primaryDriveUrl: string | undefined;
 
-    // 2. Upload / Update in Primary Google Drive (kms475531k)
+    // 2. Upload / Update in Primary Google Drive
     const { drive, folderId, isConfigured } = getGoogleDriveClient();
     const effectiveFolderId = folderId || GOOGLE_DRIVE_FOLDER_ID;
 
@@ -430,7 +430,7 @@ export function extractCleanFormData(raw: any): CleanFormData {
 /**
  * Saves this clean form record directly and immediately into both Google Drive accounts.
  * Google Drive does NOT wait for Firebase — saves direct to:
- * - Primary Drive (kms475531k)
+ * - Primary Drive
  * - Secondary Drive (dildaraliswati720)
  * File Name: record_<serialNumber>.json
  */
